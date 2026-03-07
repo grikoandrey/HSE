@@ -1,0 +1,102 @@
+{
+    "bruteforce_ips": {
+        "192.168.1.100": 12,
+        "203.0.113.45": 6
+    },
+    "dns_suspicious": [
+        "10.0.2.15",
+        "10.0.2.15",
+        "10.0.2.15",
+        "10.0.2.15",
+        "203.0.113.45"
+    ],
+    "http_attacks": [
+        "10.0.2.15",
+        "10.0.2.15",
+        "203.0.113.45",
+        "203.0.113.45",
+        "203.0.113.45"
+    ],
+    "blocked_ips": [
+        "203.0.113.45",
+        "192.168.1.100",
+        "10.0.2.15"
+    ],
+    "vulnerabilities": [
+        {
+            "software": "nginx",
+            "id": "NGINX",
+            "score": 63.70885
+        },
+        {
+            "software": "nginx",
+            "id": "SNYK:UNMANAGED-NGINX-12633012",
+            "score": 42.458015
+        },
+        {
+            "software": "nginx",
+            "id": "PRION:CVE-2013-0337",
+            "score": 42.046406
+        },
+        {
+            "software": "nginx",
+            "id": "VERACODE:37619",
+            "score": 41.85096
+        },
+        {
+            "software": "nginx",
+            "id": "VERACODE:35431",
+            "score": 41.43642
+        },
+        {
+            "software": "apache",
+            "id": "NMAP:HTTP-APACHE-NEGOTIATION.NSE",
+            "score": 41.03273
+        },
+        {
+            "software": "apache",
+            "id": "OSV:BIT-APACHE-2025-58098",
+            "score": 38.947163
+        },
+        {
+            "software": "apache",
+            "id": "OSV:BIT-APACHE-2025-49630",
+            "score": 38.947163
+        },
+        {
+            "software": "apache",
+            "id": "OSV:BIT-APACHE-2024-40898",
+            "score": 38.947163
+        },
+        {
+            "software": "apache",
+            "id": "OSV:BIT-APACHE-2024-36387",
+            "score": 38.947163
+        },
+        {
+            "software": "mysql",
+            "id": "REDHAT_UNPATCHED_MYSQL55-MYSQL-RHEL5.NASL",
+            "score": 36.756386
+        },
+        {
+            "software": "mysql",
+            "id": "REDHAT_UNPATCHED_MYSQL55-MYSQL-RHEL6.NASL",
+            "score": 36.756386
+        },
+        {
+            "software": "mysql",
+            "id": "MSF:AUXILIARY-SCANNER-MYSQL-MYSQL_HASHDUMP-",
+            "score": 36.756386
+        },
+        {
+            "software": "mysql",
+            "id": "MSF:EXPLOIT-WINDOWS-MYSQL-MYSQL_PAYLOAD-",
+            "score": 36.756386
+        },
+        {
+            "software": "mysql",
+            "id": "REDHAT_UNPATCHED-MYSQL-RHEL7.NASL",
+            "score": 36.24038
+        }
+    ]
+}
